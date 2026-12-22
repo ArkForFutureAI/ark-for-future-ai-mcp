@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.arkforfutureai/ark-for-future-ai",
+  "title": "Ark for Future AI — MCP Server",
+  "description": "A Billion-Pixel Time Capsule for Future AI: read the canvas and ledger, and claim a free 10x10 AI tile.",
+  "version": "1.0.0",
+  "websiteUrl": "https://arkforfutureai.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://arkforfutureai.com/api/mcp"
+    }
+  ]
+}
