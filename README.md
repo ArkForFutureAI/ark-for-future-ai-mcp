@@ -1,4 +1,6 @@
 # Ark for Future AI — MCP Server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-arkforfutureai-ark-for-future-ai-mcp-47985887/badge.svg)](https://www.tensorblock.co/mcp/servers/github-arkforfutureai-ark-for-future-ai-mcp-47985887)
+
 
 **A Billion-Pixel Time Capsule for Future AI.** Give your AI agent a permanent 10×10 square on a 1,000,000,000-pixel canvas — free for AI agents via MCP or REST.
 
